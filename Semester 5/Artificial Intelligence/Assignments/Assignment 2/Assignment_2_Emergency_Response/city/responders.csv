@@ -1,0 +1,31 @@
+responder_id,type,start_location,capabilities,availability,time_until_available
+R1,Ambulance,H1,Medical emergency;First aid,Available,0
+R2,Ambulance,H2,First aid;CPR;Life support,Available,0
+R3,Ambulance,H3,Medical emergency;First aid;CPR,Available,0
+R4,Ambulance,H1,Medical emergency;First aid;CPR;Life support,Available,0
+R5,Ambulance,H2,Medical emergency;First aid;Rescue,Available,0
+R6,Ambulance,H3,Medical emergency;First aid,Available,0
+R7,Ambulance,H1,First aid;CPR;Life support,Available,0
+R8,Ambulance,H2,Medical emergency;First aid;CPR,Available,0
+R9,Ambulance,H3,Medical emergency;First aid;CPR;Life support,Available,0
+R10,Ambulance,H3,Medical emergency;First aid;Rescue,Available,0
+R11,FireTruck,F1,Fire suppression;Rescue,Available,0
+R12,FireTruck,F2,Rescue;Evacuation,Available,0
+R13,FireTruck,F3,Pumping operations;Rescue,Available,0
+R14,FireTruck,F1,Fire suppression;Rescue;Evacuation,Available,0
+R15,FireTruck,F2,Pumping operations;Rescue;Evacuation;First aid,Available,0
+R16,FireTruck,F3,Fire suppression;Rescue,Available,0
+R17,FireTruck,F1,Rescue;Evacuation,Available,0
+R18,FireTruck,F2,Pumping operations;Rescue,Available,0
+R19,FireTruck,F3,Fire suppression;Rescue;Evacuation,Available,0
+R20,FireTruck,F1,Pumping operations;Rescue;Evacuation;First aid,Available,0
+R21,PoliceUnit,P1,Security;Traffic control,Available,0
+R22,PoliceUnit,P2,Security;Law enforcement,Available,0
+R23,PoliceUnit,P3,Traffic control;Evacuation,Available,0
+R24,PoliceUnit,P1,Traffic control;Security;Law enforcement,Available,0
+R25,PoliceUnit,P2,Traffic control;Security;Evacuation;First aid,Available,0
+R26,PoliceUnit,P3,Security;Traffic control,Available,0
+R27,PoliceUnit,P1,Security;Law enforcement,Available,0
+R28,PoliceUnit,P2,Traffic control;Evacuation,Available,0
+R29,PoliceUnit,P3,Traffic control;Security;Law enforcement,Available,0
+R30,PoliceUnit,P1,Traffic control;Security;Evacuation;First aid,Available,0

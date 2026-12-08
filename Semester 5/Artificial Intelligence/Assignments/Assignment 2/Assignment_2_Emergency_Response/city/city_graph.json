@@ -1,0 +1,4962 @@
+{
+  "nodes": [
+    {
+      "id": "N1",
+      "name": "N1",
+      "x": 34,
+      "y": 170,
+      "type": "normal"
+    },
+    {
+      "id": "N2",
+      "name": "N2",
+      "x": 1088,
+      "y": 193,
+      "type": "normal"
+    },
+    {
+      "id": "N3",
+      "name": "N3",
+      "x": 2098,
+      "y": 49,
+      "type": "normal"
+    },
+    {
+      "id": "N4",
+      "name": "N4",
+      "x": 3182,
+      "y": 208,
+      "type": "normal"
+    },
+    {
+      "id": "N5",
+      "name": "N5",
+      "x": 4146,
+      "y": 119,
+      "type": "normal"
+    },
+    {
+      "id": "N6",
+      "name": "N6",
+      "x": 5208,
+      "y": 56,
+      "type": "normal"
+    },
+    {
+      "id": "N7",
+      "name": "N7",
+      "x": 6030,
+      "y": 142,
+      "type": "normal"
+    },
+    {
+      "id": "N8",
+      "name": "N8",
+      "x": 7027,
+      "y": 197,
+      "type": "normal"
+    },
+    {
+      "id": "N9",
+      "name": "N9",
+      "x": 8083,
+      "y": 44,
+      "type": "normal"
+    },
+    {
+      "id": "N10",
+      "name": "N10",
+      "x": 9211,
+      "y": 1,
+      "type": "normal"
+    },
+    {
+      "id": "N11",
+      "name": "N11",
+      "x": 10055,
+      "y": 221,
+      "type": "normal"
+    },
+    {
+      "id": "N12",
+      "name": "N12",
+      "x": 11003,
+      "y": 226,
+      "type": "normal"
+    },
+    {
+      "id": "N13",
+      "name": "N13",
+      "x": 12086,
+      "y": 182,
+      "type": "normal"
+    },
+    {
+      "id": "N14",
+      "name": "N14",
+      "x": 13234,
+      "y": 215,
+      "type": "normal"
+    },
+    {
+      "id": "N15",
+      "name": "N15",
+      "x": 14108,
+      "y": 68,
+      "type": "normal"
+    },
+    {
+      "id": "N16",
+      "name": "N16",
+      "x": 29,
+      "y": 1040,
+      "type": "normal"
+    },
+    {
+      "id": "N17",
+      "name": "N17",
+      "x": 1174,
+      "y": 1142,
+      "type": "normal"
+    },
+    {
+      "id": "N18",
+      "name": "N18",
+      "x": 2156,
+      "y": 1017,
+      "type": "normal"
+    },
+    {
+      "id": "N19",
+      "name": "N19",
+      "x": 3004,
+      "y": 1024,
+      "type": "normal"
+    },
+    {
+      "id": "N20",
+      "name": "N20",
+      "x": 4030,
+      "y": 1170,
+      "type": "normal"
+    },
+    {
+      "id": "N21",
+      "name": "N21",
+      "x": 5200,
+      "y": 1117,
+      "type": "normal"
+    },
+    {
+      "id": "N22",
+      "name": "N22",
+      "x": 6211,
+      "y": 1224,
+      "type": "normal"
+    },
+    {
+      "id": "N23",
+      "name": "N23",
+      "x": 7066,
+      "y": 1180,
+      "type": "normal"
+    },
+    {
+      "id": "N24",
+      "name": "N24",
+      "x": 8109,
+      "y": 1051,
+      "type": "normal"
+    },
+    {
+      "id": "N25",
+      "name": "N25",
+      "x": 9184,
+      "y": 1138,
+      "type": "normal"
+    },
+    {
+      "id": "N26",
+      "name": "N26",
+      "x": 10018,
+      "y": 1043,
+      "type": "normal"
+    },
+    {
+      "id": "N27",
+      "name": "N27",
+      "x": 11185,
+      "y": 1108,
+      "type": "normal"
+    },
+    {
+      "id": "N28",
+      "name": "N28",
+      "x": 12000,
+      "y": 1193,
+      "type": "normal"
+    },
+    {
+      "id": "N29",
+      "name": "N29",
+      "x": 13159,
+      "y": 1099,
+      "type": "normal"
+    },
+    {
+      "id": "N30",
+      "name": "N30",
+      "x": 14233,
+      "y": 1048,
+      "type": "normal"
+    },
+    {
+      "id": "N31",
+      "name": "N31",
+      "x": 100,
+      "y": 2195,
+      "type": "normal"
+    },
+    {
+      "id": "H1",
+      "name": "H1",
+      "x": 1201,
+      "y": 2214,
+      "type": "hospital"
+    },
+    {
+      "id": "N33",
+      "name": "N33",
+      "x": 2227,
+      "y": 2135,
+      "type": "normal"
+    },
+    {
+      "id": "N34",
+      "name": "N34",
+      "x": 3073,
+      "y": 2177,
+      "type": "normal"
+    },
+    {
+      "id": "N35",
+      "name": "N35",
+      "x": 4126,
+      "y": 2213,
+      "type": "normal"
+    },
+    {
+      "id": "N36",
+      "name": "N36",
+      "x": 5076,
+      "y": 2208,
+      "type": "normal"
+    },
+    {
+      "id": "H2",
+      "name": "H2",
+      "x": 6108,
+      "y": 2182,
+      "type": "hospital"
+    },
+    {
+      "id": "N38",
+      "name": "N38",
+      "x": 7161,
+      "y": 2128,
+      "type": "normal"
+    },
+    {
+      "id": "N39",
+      "name": "N39",
+      "x": 8223,
+      "y": 2050,
+      "type": "normal"
+    },
+    {
+      "id": "N40",
+      "name": "N40",
+      "x": 9094,
+      "y": 2102,
+      "type": "normal"
+    },
+    {
+      "id": "N41",
+      "name": "N41",
+      "x": 10183,
+      "y": 2094,
+      "type": "normal"
+    },
+    {
+      "id": "N42",
+      "name": "N42",
+      "x": 11114,
+      "y": 2031,
+      "type": "normal"
+    },
+    {
+      "id": "F3",
+      "name": "F3",
+      "x": 12144,
+      "y": 2063,
+      "type": "fire_station"
+    },
+    {
+      "id": "N44",
+      "name": "N44",
+      "x": 13121,
+      "y": 2126,
+      "type": "normal"
+    },
+    {
+      "id": "N45",
+      "name": "N45",
+      "x": 14009,
+      "y": 2016,
+      "type": "normal"
+    },
+    {
+      "id": "N46",
+      "name": "N46",
+      "x": 40,
+      "y": 3107,
+      "type": "normal"
+    },
+    {
+      "id": "N47",
+      "name": "N47",
+      "x": 1162,
+      "y": 3054,
+      "type": "normal"
+    },
+    {
+      "id": "N48",
+      "name": "N48",
+      "x": 2221,
+      "y": 3085,
+      "type": "normal"
+    },
+    {
+      "id": "N49",
+      "name": "N49",
+      "x": 3147,
+      "y": 3236,
+      "type": "normal"
+    },
+    {
+      "id": "N50",
+      "name": "N50",
+      "x": 4179,
+      "y": 3128,
+      "type": "normal"
+    },
+    {
+      "id": "N51",
+      "name": "N51",
+      "x": 5158,
+      "y": 3085,
+      "type": "normal"
+    },
+    {
+      "id": "N52",
+      "name": "N52",
+      "x": 6105,
+      "y": 3178,
+      "type": "normal"
+    },
+    {
+      "id": "N53",
+      "name": "N53",
+      "x": 7162,
+      "y": 3095,
+      "type": "normal"
+    },
+    {
+      "id": "N54",
+      "name": "N54",
+      "x": 8145,
+      "y": 3086,
+      "type": "normal"
+    },
+    {
+      "id": "N55",
+      "name": "N55",
+      "x": 9234,
+      "y": 3159,
+      "type": "normal"
+    },
+    {
+      "id": "N56",
+      "name": "N56",
+      "x": 10135,
+      "y": 3096,
+      "type": "normal"
+    },
+    {
+      "id": "N57",
+      "name": "N57",
+      "x": 11026,
+      "y": 3113,
+      "type": "normal"
+    },
+    {
+      "id": "N58",
+      "name": "N58",
+      "x": 12017,
+      "y": 3191,
+      "type": "normal"
+    },
+    {
+      "id": "N59",
+      "name": "N59",
+      "x": 13172,
+      "y": 3144,
+      "type": "normal"
+    },
+    {
+      "id": "N60",
+      "name": "N60",
+      "x": 14142,
+      "y": 3072,
+      "type": "normal"
+    },
+    {
+      "id": "N61",
+      "name": "N61",
+      "x": 205,
+      "y": 4006,
+      "type": "normal"
+    },
+    {
+      "id": "N62",
+      "name": "N62",
+      "x": 1194,
+      "y": 4063,
+      "type": "normal"
+    },
+    {
+      "id": "P1",
+      "name": "P1",
+      "x": 2046,
+      "y": 4007,
+      "type": "police"
+    },
+    {
+      "id": "N64",
+      "name": "N64",
+      "x": 3073,
+      "y": 4221,
+      "type": "normal"
+    },
+    {
+      "id": "N65",
+      "name": "N65",
+      "x": 4048,
+      "y": 4170,
+      "type": "normal"
+    },
+    {
+      "id": "N66",
+      "name": "N66",
+      "x": 5144,
+      "y": 4120,
+      "type": "normal"
+    },
+    {
+      "id": "N67",
+      "name": "N67",
+      "x": 6120,
+      "y": 4181,
+      "type": "normal"
+    },
+    {
+      "id": "P2",
+      "name": "P2",
+      "x": 7006,
+      "y": 4023,
+      "type": "police"
+    },
+    {
+      "id": "N69",
+      "name": "N69",
+      "x": 8101,
+      "y": 4057,
+      "type": "normal"
+    },
+    {
+      "id": "N70",
+      "name": "N70",
+      "x": 9199,
+      "y": 4015,
+      "type": "normal"
+    },
+    {
+      "id": "N71",
+      "name": "N71",
+      "x": 10092,
+      "y": 4198,
+      "type": "normal"
+    },
+    {
+      "id": "N72",
+      "name": "N72",
+      "x": 11230,
+      "y": 4160,
+      "type": "normal"
+    },
+    {
+      "id": "P3",
+      "name": "P3",
+      "x": 12221,
+      "y": 4203,
+      "type": "police"
+    },
+    {
+      "id": "N74",
+      "name": "N74",
+      "x": 13012,
+      "y": 4204,
+      "type": "normal"
+    },
+    {
+      "id": "N75",
+      "name": "N75",
+      "x": 14193,
+      "y": 4031,
+      "type": "normal"
+    },
+    {
+      "id": "N76",
+      "name": "N76",
+      "x": 67,
+      "y": 5070,
+      "type": "normal"
+    },
+    {
+      "id": "N77",
+      "name": "N77",
+      "x": 1018,
+      "y": 5240,
+      "type": "normal"
+    },
+    {
+      "id": "N78",
+      "name": "N78",
+      "x": 2236,
+      "y": 5049,
+      "type": "normal"
+    },
+    {
+      "id": "N79",
+      "name": "N79",
+      "x": 3168,
+      "y": 5051,
+      "type": "normal"
+    },
+    {
+      "id": "N80",
+      "name": "N80",
+      "x": 4028,
+      "y": 5017,
+      "type": "normal"
+    },
+    {
+      "id": "N81",
+      "name": "N81",
+      "x": 5139,
+      "y": 5068,
+      "type": "normal"
+    },
+    {
+      "id": "N82",
+      "name": "N82",
+      "x": 6015,
+      "y": 5003,
+      "type": "normal"
+    },
+    {
+      "id": "N83",
+      "name": "N83",
+      "x": 7221,
+      "y": 5178,
+      "type": "normal"
+    },
+    {
+      "id": "N84",
+      "name": "N84",
+      "x": 8206,
+      "y": 5226,
+      "type": "normal"
+    },
+    {
+      "id": "N85",
+      "name": "N85",
+      "x": 9027,
+      "y": 5174,
+      "type": "normal"
+    },
+    {
+      "id": "N86",
+      "name": "N86",
+      "x": 10115,
+      "y": 5016,
+      "type": "normal"
+    },
+    {
+      "id": "N87",
+      "name": "N87",
+      "x": 11106,
+      "y": 5153,
+      "type": "normal"
+    },
+    {
+      "id": "N88",
+      "name": "N88",
+      "x": 12165,
+      "y": 5177,
+      "type": "normal"
+    },
+    {
+      "id": "N89",
+      "name": "N89",
+      "x": 13185,
+      "y": 5211,
+      "type": "normal"
+    },
+    {
+      "id": "N90",
+      "name": "N90",
+      "x": 14171,
+      "y": 5170,
+      "type": "normal"
+    },
+    {
+      "id": "N91",
+      "name": "N91",
+      "x": 215,
+      "y": 6010,
+      "type": "normal"
+    },
+    {
+      "id": "N92",
+      "name": "N92",
+      "x": 1012,
+      "y": 6187,
+      "type": "normal"
+    },
+    {
+      "id": "N93",
+      "name": "N93",
+      "x": 2084,
+      "y": 6236,
+      "type": "normal"
+    },
+    {
+      "id": "N94",
+      "name": "N94",
+      "x": 3143,
+      "y": 6129,
+      "type": "normal"
+    },
+    {
+      "id": "N95",
+      "name": "N95",
+      "x": 4026,
+      "y": 6103,
+      "type": "normal"
+    },
+    {
+      "id": "N96",
+      "name": "N96",
+      "x": 5172,
+      "y": 6180,
+      "type": "normal"
+    },
+    {
+      "id": "N97",
+      "name": "N97",
+      "x": 6120,
+      "y": 6188,
+      "type": "normal"
+    },
+    {
+      "id": "N98",
+      "name": "N98",
+      "x": 7021,
+      "y": 6069,
+      "type": "normal"
+    },
+    {
+      "id": "N99",
+      "name": "N99",
+      "x": 8214,
+      "y": 6039,
+      "type": "normal"
+    },
+    {
+      "id": "N100",
+      "name": "N100",
+      "x": 9140,
+      "y": 6050,
+      "type": "normal"
+    },
+    {
+      "id": "N101",
+      "name": "N101",
+      "x": 10149,
+      "y": 6147,
+      "type": "normal"
+    },
+    {
+      "id": "N102",
+      "name": "N102",
+      "x": 11101,
+      "y": 6108,
+      "type": "normal"
+    },
+    {
+      "id": "N103",
+      "name": "N103",
+      "x": 12146,
+      "y": 6098,
+      "type": "normal"
+    },
+    {
+      "id": "N104",
+      "name": "N104",
+      "x": 13235,
+      "y": 6228,
+      "type": "normal"
+    },
+    {
+      "id": "N105",
+      "name": "N105",
+      "x": 14023,
+      "y": 6223,
+      "type": "normal"
+    },
+    {
+      "id": "N106",
+      "name": "N106",
+      "x": 170,
+      "y": 7231,
+      "type": "normal"
+    },
+    {
+      "id": "N107",
+      "name": "N107",
+      "x": 1082,
+      "y": 7150,
+      "type": "normal"
+    },
+    {
+      "id": "F1",
+      "name": "F1",
+      "x": 2144,
+      "y": 7183,
+      "type": "fire_station"
+    },
+    {
+      "id": "N109",
+      "name": "N109",
+      "x": 3033,
+      "y": 7092,
+      "type": "normal"
+    },
+    {
+      "id": "N110",
+      "name": "N110",
+      "x": 4024,
+      "y": 7100,
+      "type": "normal"
+    },
+    {
+      "id": "N111",
+      "name": "N111",
+      "x": 5049,
+      "y": 7052,
+      "type": "normal"
+    },
+    {
+      "id": "N112",
+      "name": "N112",
+      "x": 6155,
+      "y": 7216,
+      "type": "normal"
+    },
+    {
+      "id": "F2",
+      "name": "F2",
+      "x": 7082,
+      "y": 7237,
+      "type": "fire_station"
+    },
+    {
+      "id": "N114",
+      "name": "N114",
+      "x": 8154,
+      "y": 7101,
+      "type": "normal"
+    },
+    {
+      "id": "N115",
+      "name": "N115",
+      "x": 9206,
+      "y": 7043,
+      "type": "normal"
+    },
+    {
+      "id": "N116",
+      "name": "N116",
+      "x": 10042,
+      "y": 7052,
+      "type": "normal"
+    },
+    {
+      "id": "N117",
+      "name": "N117",
+      "x": 11060,
+      "y": 7130,
+      "type": "normal"
+    },
+    {
+      "id": "H3",
+      "name": "H3",
+      "x": 12240,
+      "y": 7017,
+      "type": "hospital"
+    },
+    {
+      "id": "N119",
+      "name": "N119",
+      "x": 13062,
+      "y": 7121,
+      "type": "normal"
+    },
+    {
+      "id": "N120",
+      "name": "N120",
+      "x": 14139,
+      "y": 7072,
+      "type": "normal"
+    },
+    {
+      "id": "N121",
+      "name": "N121",
+      "x": 141,
+      "y": 8150,
+      "type": "normal"
+    },
+    {
+      "id": "N122",
+      "name": "N122",
+      "x": 1082,
+      "y": 8104,
+      "type": "normal"
+    },
+    {
+      "id": "N123",
+      "name": "N123",
+      "x": 2202,
+      "y": 8192,
+      "type": "normal"
+    },
+    {
+      "id": "N124",
+      "name": "N124",
+      "x": 3231,
+      "y": 8042,
+      "type": "normal"
+    },
+    {
+      "id": "N125",
+      "name": "N125",
+      "x": 4237,
+      "y": 8171,
+      "type": "normal"
+    },
+    {
+      "id": "N126",
+      "name": "N126",
+      "x": 5038,
+      "y": 8198,
+      "type": "normal"
+    },
+    {
+      "id": "N127",
+      "name": "N127",
+      "x": 6025,
+      "y": 8147,
+      "type": "normal"
+    },
+    {
+      "id": "N128",
+      "name": "N128",
+      "x": 7021,
+      "y": 8078,
+      "type": "normal"
+    },
+    {
+      "id": "N129",
+      "name": "N129",
+      "x": 8142,
+      "y": 8058,
+      "type": "normal"
+    },
+    {
+      "id": "N130",
+      "name": "N130",
+      "x": 9021,
+      "y": 8022,
+      "type": "normal"
+    },
+    {
+      "id": "N131",
+      "name": "N131",
+      "x": 10071,
+      "y": 8145,
+      "type": "normal"
+    },
+    {
+      "id": "N132",
+      "name": "N132",
+      "x": 11001,
+      "y": 8095,
+      "type": "normal"
+    },
+    {
+      "id": "N133",
+      "name": "N133",
+      "x": 12110,
+      "y": 8085,
+      "type": "normal"
+    },
+    {
+      "id": "N134",
+      "name": "N134",
+      "x": 13095,
+      "y": 8158,
+      "type": "normal"
+    },
+    {
+      "id": "N135",
+      "name": "N135",
+      "x": 14088,
+      "y": 8063,
+      "type": "normal"
+    },
+    {
+      "id": "N136",
+      "name": "N136",
+      "x": 235,
+      "y": 9130,
+      "type": "normal"
+    },
+    {
+      "id": "N137",
+      "name": "N137",
+      "x": 1168,
+      "y": 9068,
+      "type": "normal"
+    },
+    {
+      "id": "N138",
+      "name": "N138",
+      "x": 2077,
+      "y": 9184,
+      "type": "normal"
+    },
+    {
+      "id": "N139",
+      "name": "N139",
+      "x": 3231,
+      "y": 9050,
+      "type": "normal"
+    },
+    {
+      "id": "N140",
+      "name": "N140",
+      "x": 4210,
+      "y": 9149,
+      "type": "normal"
+    },
+    {
+      "id": "N141",
+      "name": "N141",
+      "x": 5237,
+      "y": 9034,
+      "type": "normal"
+    },
+    {
+      "id": "N142",
+      "name": "N142",
+      "x": 6015,
+      "y": 9204,
+      "type": "normal"
+    },
+    {
+      "id": "N143",
+      "name": "N143",
+      "x": 7167,
+      "y": 9159,
+      "type": "normal"
+    },
+    {
+      "id": "N144",
+      "name": "N144",
+      "x": 8142,
+      "y": 9168,
+      "type": "normal"
+    },
+    {
+      "id": "N145",
+      "name": "N145",
+      "x": 9014,
+      "y": 9193,
+      "type": "normal"
+    },
+    {
+      "id": "N146",
+      "name": "N146",
+      "x": 10035,
+      "y": 9093,
+      "type": "normal"
+    },
+    {
+      "id": "N147",
+      "name": "N147",
+      "x": 11048,
+      "y": 9014,
+      "type": "normal"
+    },
+    {
+      "id": "N148",
+      "name": "N148",
+      "x": 12127,
+      "y": 9212,
+      "type": "normal"
+    },
+    {
+      "id": "N149",
+      "name": "N149",
+      "x": 13021,
+      "y": 9068,
+      "type": "normal"
+    },
+    {
+      "id": "N150",
+      "name": "N150",
+      "x": 14051,
+      "y": 9047,
+      "type": "normal"
+    }
+  ],
+  "roads": [
+    {
+      "from": "N1",
+      "to": "N2",
+      "distance": 1146,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N2",
+      "to": "N1",
+      "distance": 1146,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N1",
+      "to": "N16",
+      "distance": 984,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N16",
+      "to": "N1",
+      "distance": 984,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N2",
+      "to": "N3",
+      "distance": 1136,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N3",
+      "to": "N2",
+      "distance": 1136,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N2",
+      "to": "N17",
+      "distance": 993,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N17",
+      "to": "N2",
+      "distance": 993,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N3",
+      "to": "N4",
+      "distance": 1251,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N4",
+      "to": "N3",
+      "distance": 1251,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N3",
+      "to": "N18",
+      "distance": 1059,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N18",
+      "to": "N3",
+      "distance": 1059,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N4",
+      "to": "N5",
+      "distance": 1069,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N5",
+      "to": "N4",
+      "distance": 1069,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N4",
+      "to": "N19",
+      "distance": 924,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N19",
+      "to": "N4",
+      "distance": 924,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N5",
+      "to": "N6",
+      "distance": 1138,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N6",
+      "to": "N5",
+      "distance": 1138,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N5",
+      "to": "N20",
+      "distance": 1173,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N20",
+      "to": "N5",
+      "distance": 1173,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N6",
+      "to": "N7",
+      "distance": 931,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N7",
+      "to": "N6",
+      "distance": 931,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N6",
+      "to": "N21",
+      "distance": 1156,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N21",
+      "to": "N6",
+      "distance": 1156,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N7",
+      "to": "N8",
+      "distance": 1019,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N8",
+      "to": "N7",
+      "distance": 1019,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N7",
+      "to": "N22",
+      "distance": 1192,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N22",
+      "to": "N7",
+      "distance": 1192,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N8",
+      "to": "N23",
+      "distance": 1030,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N23",
+      "to": "N8",
+      "distance": 1030,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N9",
+      "to": "N10",
+      "distance": 1164,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N10",
+      "to": "N9",
+      "distance": 1164,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N9",
+      "to": "N24",
+      "distance": 1126,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N24",
+      "to": "N9",
+      "distance": 1126,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N10",
+      "to": "N11",
+      "distance": 981,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N11",
+      "to": "N10",
+      "distance": 981,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N10",
+      "to": "N25",
+      "distance": 1293,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N25",
+      "to": "N10",
+      "distance": 1293,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N11",
+      "to": "N12",
+      "distance": 1072,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N12",
+      "to": "N11",
+      "distance": 1072,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N11",
+      "to": "N26",
+      "distance": 863,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N26",
+      "to": "N11",
+      "distance": 863,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N12",
+      "to": "N13",
+      "distance": 1163,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N13",
+      "to": "N12",
+      "distance": 1163,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N12",
+      "to": "N27",
+      "distance": 1014,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N27",
+      "to": "N12",
+      "distance": 1014,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N13",
+      "to": "N14",
+      "distance": 1230,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N14",
+      "to": "N13",
+      "distance": 1230,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N13",
+      "to": "N28",
+      "distance": 1114,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N28",
+      "to": "N13",
+      "distance": 1114,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N14",
+      "to": "N15",
+      "distance": 985,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N15",
+      "to": "N14",
+      "distance": 985,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N14",
+      "to": "N29",
+      "distance": 917,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N29",
+      "to": "N14",
+      "distance": 917,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N15",
+      "to": "N30",
+      "distance": 1132,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N30",
+      "to": "N15",
+      "distance": 1132,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N16",
+      "to": "N17",
+      "distance": 1293,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N17",
+      "to": "N16",
+      "distance": 1293,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N16",
+      "to": "N31",
+      "distance": 1231,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N31",
+      "to": "N16",
+      "distance": 1231,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N17",
+      "to": "N18",
+      "distance": 1132,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N18",
+      "to": "N17",
+      "distance": 1132,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N17",
+      "to": "H1",
+      "distance": 1108,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "H1",
+      "to": "N17",
+      "distance": 1108,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N18",
+      "to": "N19",
+      "distance": 938,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N19",
+      "to": "N18",
+      "distance": 938,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N18",
+      "to": "N33",
+      "distance": 1198,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N33",
+      "to": "N18",
+      "distance": 1198,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N19",
+      "to": "N20",
+      "distance": 1106,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N20",
+      "to": "N19",
+      "distance": 1106,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N19",
+      "to": "N34",
+      "distance": 1227,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N34",
+      "to": "N19",
+      "distance": 1227,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N20",
+      "to": "N21",
+      "distance": 1237,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N21",
+      "to": "N20",
+      "distance": 1237,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N20",
+      "to": "N35",
+      "distance": 1138,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N35",
+      "to": "N20",
+      "distance": 1138,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N21",
+      "to": "N22",
+      "distance": 1042,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N22",
+      "to": "N21",
+      "distance": 1042,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N21",
+      "to": "N36",
+      "distance": 1129,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N36",
+      "to": "N21",
+      "distance": 1129,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N22",
+      "to": "N23",
+      "distance": 953,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N23",
+      "to": "N22",
+      "distance": 953,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N22",
+      "to": "H2",
+      "distance": 1001,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "H2",
+      "to": "N22",
+      "distance": 1001,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N23",
+      "to": "N38",
+      "distance": 1095,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N38",
+      "to": "N23",
+      "distance": 1095,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N24",
+      "to": "N25",
+      "distance": 1129,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N25",
+      "to": "N24",
+      "distance": 1129,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N24",
+      "to": "N39",
+      "distance": 1143,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N39",
+      "to": "N24",
+      "distance": 1143,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N25",
+      "to": "N26",
+      "distance": 922,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N26",
+      "to": "N25",
+      "distance": 922,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N25",
+      "to": "N40",
+      "distance": 1027,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N40",
+      "to": "N25",
+      "distance": 1027,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N26",
+      "to": "N27",
+      "distance": 1302,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N27",
+      "to": "N26",
+      "distance": 1302,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N26",
+      "to": "N41",
+      "distance": 1176,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N41",
+      "to": "N26",
+      "distance": 1176,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N27",
+      "to": "N28",
+      "distance": 915,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N28",
+      "to": "N27",
+      "distance": 915,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N27",
+      "to": "N42",
+      "distance": 1026,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N42",
+      "to": "N27",
+      "distance": 1026,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N28",
+      "to": "N29",
+      "distance": 1317,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N29",
+      "to": "N28",
+      "distance": 1317,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N28",
+      "to": "F3",
+      "distance": 999,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "F3",
+      "to": "N28",
+      "distance": 999,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N29",
+      "to": "N30",
+      "distance": 1221,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N30",
+      "to": "N29",
+      "distance": 1221,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N29",
+      "to": "N44",
+      "distance": 1180,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N44",
+      "to": "N29",
+      "distance": 1180,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N29",
+      "to": "N45",
+      "distance": 1289,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N45",
+      "to": "N29",
+      "distance": 1289,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N30",
+      "to": "N45",
+      "distance": 1058,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N45",
+      "to": "N30",
+      "distance": 1058,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N31",
+      "to": "H1",
+      "distance": 1140,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "H1",
+      "to": "N31",
+      "distance": 1140,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N31",
+      "to": "N46",
+      "distance": 988,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N46",
+      "to": "N31",
+      "distance": 988,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N31",
+      "to": "N47",
+      "distance": 1411,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N47",
+      "to": "N31",
+      "distance": 1411,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "H1",
+      "to": "N33",
+      "distance": 1113,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N33",
+      "to": "H1",
+      "distance": 1113,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "H1",
+      "to": "N47",
+      "distance": 939,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N47",
+      "to": "H1",
+      "distance": 939,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N33",
+      "to": "N34",
+      "distance": 918,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N34",
+      "to": "N33",
+      "distance": 918,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N33",
+      "to": "N48",
+      "distance": 970,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N48",
+      "to": "N33",
+      "distance": 970,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N34",
+      "to": "N35",
+      "distance": 1166,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N35",
+      "to": "N34",
+      "distance": 1166,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N34",
+      "to": "N49",
+      "distance": 1192,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N49",
+      "to": "N34",
+      "distance": 1192,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N35",
+      "to": "N36",
+      "distance": 978,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N36",
+      "to": "N35",
+      "distance": 978,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N35",
+      "to": "N50",
+      "distance": 980,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N50",
+      "to": "N35",
+      "distance": 980,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N36",
+      "to": "H2",
+      "distance": 1080,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "H2",
+      "to": "N36",
+      "distance": 1080,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N36",
+      "to": "N51",
+      "distance": 944,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N51",
+      "to": "N36",
+      "distance": 944,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "H2",
+      "to": "N38",
+      "distance": 1146,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N38",
+      "to": "H2",
+      "distance": 1146,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "H2",
+      "to": "N52",
+      "distance": 1145,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N52",
+      "to": "H2",
+      "distance": 1145,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N38",
+      "to": "N39",
+      "distance": 1091,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N39",
+      "to": "N38",
+      "distance": 1091,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N38",
+      "to": "N53",
+      "distance": 1076,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N53",
+      "to": "N38",
+      "distance": 1076,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N39",
+      "to": "N40",
+      "distance": 942,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N40",
+      "to": "N39",
+      "distance": 942,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N39",
+      "to": "N54",
+      "distance": 1191,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N54",
+      "to": "N39",
+      "distance": 1191,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N40",
+      "to": "N41",
+      "distance": 1249,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N41",
+      "to": "N40",
+      "distance": 1249,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N40",
+      "to": "N55",
+      "distance": 1090,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N55",
+      "to": "N40",
+      "distance": 1090,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N41",
+      "to": "N42",
+      "distance": 1057,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N42",
+      "to": "N41",
+      "distance": 1057,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N41",
+      "to": "N56",
+      "distance": 1056,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N56",
+      "to": "N41",
+      "distance": 1056,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N41",
+      "to": "N57",
+      "distance": 1469,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N57",
+      "to": "N41",
+      "distance": 1469,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N42",
+      "to": "F3",
+      "distance": 1055,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "F3",
+      "to": "N42",
+      "distance": 1055,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N42",
+      "to": "N57",
+      "distance": 1136,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N57",
+      "to": "N42",
+      "distance": 1136,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "F3",
+      "to": "N44",
+      "distance": 1033,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N44",
+      "to": "F3",
+      "distance": 1033,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "F3",
+      "to": "N58",
+      "distance": 1303,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N58",
+      "to": "F3",
+      "distance": 1303,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N44",
+      "to": "N45",
+      "distance": 922,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N45",
+      "to": "N44",
+      "distance": 922,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N44",
+      "to": "N59",
+      "distance": 1051,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N59",
+      "to": "N44",
+      "distance": 1051,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N45",
+      "to": "N60",
+      "distance": 1125,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N60",
+      "to": "N45",
+      "distance": 1125,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N46",
+      "to": "N47",
+      "distance": 1170,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N47",
+      "to": "N46",
+      "distance": 1170,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N46",
+      "to": "N61",
+      "distance": 959,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N61",
+      "to": "N46",
+      "distance": 959,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N47",
+      "to": "N48",
+      "distance": 1209,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N48",
+      "to": "N47",
+      "distance": 1209,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N47",
+      "to": "N62",
+      "distance": 1115,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N62",
+      "to": "N47",
+      "distance": 1115,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N48",
+      "to": "N49",
+      "distance": 1075,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N49",
+      "to": "N48",
+      "distance": 1075,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N48",
+      "to": "P1",
+      "distance": 966,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "P1",
+      "to": "N48",
+      "distance": 966,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N49",
+      "to": "N50",
+      "distance": 1116,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N50",
+      "to": "N49",
+      "distance": 1116,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N49",
+      "to": "N64",
+      "distance": 1011,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N64",
+      "to": "N49",
+      "distance": 1011,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N50",
+      "to": "N51",
+      "distance": 1048,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N51",
+      "to": "N50",
+      "distance": 1048,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N50",
+      "to": "N65",
+      "distance": 1110,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N65",
+      "to": "N50",
+      "distance": 1110,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N51",
+      "to": "N52",
+      "distance": 997,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N52",
+      "to": "N51",
+      "distance": 997,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N51",
+      "to": "N66",
+      "distance": 1190,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N66",
+      "to": "N51",
+      "distance": 1190,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N52",
+      "to": "N53",
+      "distance": 1206,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N53",
+      "to": "N52",
+      "distance": 1206,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N52",
+      "to": "N67",
+      "distance": 1138,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N67",
+      "to": "N52",
+      "distance": 1138,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N53",
+      "to": "P2",
+      "distance": 1034,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "P2",
+      "to": "N53",
+      "distance": 1034,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N54",
+      "to": "N55",
+      "distance": 1188,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N55",
+      "to": "N54",
+      "distance": 1188,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N54",
+      "to": "N69",
+      "distance": 1116,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N69",
+      "to": "N54",
+      "distance": 1116,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N55",
+      "to": "N56",
+      "distance": 961,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N56",
+      "to": "N55",
+      "distance": 961,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N55",
+      "to": "N70",
+      "distance": 933,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N70",
+      "to": "N55",
+      "distance": 933,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N56",
+      "to": "N57",
+      "distance": 945,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N57",
+      "to": "N56",
+      "distance": 945,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N56",
+      "to": "N71",
+      "distance": 1159,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N71",
+      "to": "N56",
+      "distance": 1159,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N57",
+      "to": "N58",
+      "distance": 1097,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N58",
+      "to": "N57",
+      "distance": 1097,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N57",
+      "to": "N72",
+      "distance": 1178,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N72",
+      "to": "N57",
+      "distance": 1178,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N57",
+      "to": "P3",
+      "distance": 1845,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "P3",
+      "to": "N57",
+      "distance": 1845,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N58",
+      "to": "N59",
+      "distance": 1231,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N59",
+      "to": "N58",
+      "distance": 1231,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N58",
+      "to": "P3",
+      "distance": 1102,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "P3",
+      "to": "N58",
+      "distance": 1102,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N59",
+      "to": "N60",
+      "distance": 1070,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N60",
+      "to": "N59",
+      "distance": 1070,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N59",
+      "to": "N74",
+      "distance": 1186,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N74",
+      "to": "N59",
+      "distance": 1186,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N60",
+      "to": "N75",
+      "distance": 1082,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N75",
+      "to": "N60",
+      "distance": 1082,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N61",
+      "to": "N62",
+      "distance": 1046,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N62",
+      "to": "N61",
+      "distance": 1046,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N61",
+      "to": "N76",
+      "distance": 1110,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N76",
+      "to": "N61",
+      "distance": 1110,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N62",
+      "to": "P1",
+      "distance": 887,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "P1",
+      "to": "N62",
+      "distance": 887,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N62",
+      "to": "N77",
+      "distance": 1264,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N77",
+      "to": "N62",
+      "distance": 1264,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "P1",
+      "to": "N64",
+      "distance": 1115,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N64",
+      "to": "P1",
+      "distance": 1115,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "P1",
+      "to": "N78",
+      "distance": 1117,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N78",
+      "to": "P1",
+      "distance": 1117,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N64",
+      "to": "N65",
+      "distance": 1063,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N65",
+      "to": "N64",
+      "distance": 1063,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N64",
+      "to": "N79",
+      "distance": 949,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N79",
+      "to": "N64",
+      "distance": 949,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N65",
+      "to": "N66",
+      "distance": 1143,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N66",
+      "to": "N65",
+      "distance": 1143,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N65",
+      "to": "N80",
+      "distance": 875,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N80",
+      "to": "N65",
+      "distance": 875,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N66",
+      "to": "N67",
+      "distance": 1002,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N67",
+      "to": "N66",
+      "distance": 1002,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N66",
+      "to": "N81",
+      "distance": 987,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N81",
+      "to": "N66",
+      "distance": 987,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N67",
+      "to": "P2",
+      "distance": 945,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "P2",
+      "to": "N67",
+      "distance": 945,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N67",
+      "to": "N82",
+      "distance": 858,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N82",
+      "to": "N67",
+      "distance": 858,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "P2",
+      "to": "N83",
+      "distance": 1214,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N83",
+      "to": "P2",
+      "distance": 1214,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N69",
+      "to": "N70",
+      "distance": 1132,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N70",
+      "to": "N69",
+      "distance": 1132,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N69",
+      "to": "N84",
+      "distance": 1209,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N84",
+      "to": "N69",
+      "distance": 1209,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N70",
+      "to": "N71",
+      "distance": 1018,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N71",
+      "to": "N70",
+      "distance": 1018,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N70",
+      "to": "N85",
+      "distance": 1286,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N85",
+      "to": "N70",
+      "distance": 1286,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N70",
+      "to": "N86",
+      "distance": 1556,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N86",
+      "to": "N70",
+      "distance": 1556,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N71",
+      "to": "N72",
+      "distance": 1169,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N72",
+      "to": "N71",
+      "distance": 1169,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N71",
+      "to": "N86",
+      "distance": 859,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N86",
+      "to": "N71",
+      "distance": 859,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N72",
+      "to": "P3",
+      "distance": 1027,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "P3",
+      "to": "N72",
+      "distance": 1027,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N72",
+      "to": "N87",
+      "distance": 1099,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N87",
+      "to": "N72",
+      "distance": 1099,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "P3",
+      "to": "N74",
+      "distance": 878,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N74",
+      "to": "P3",
+      "distance": 878,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "P3",
+      "to": "N88",
+      "distance": 1102,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N88",
+      "to": "P3",
+      "distance": 1102,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N74",
+      "to": "N75",
+      "distance": 1351,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N75",
+      "to": "N74",
+      "distance": 1351,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N74",
+      "to": "N89",
+      "distance": 1045,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N89",
+      "to": "N74",
+      "distance": 1045,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N75",
+      "to": "N90",
+      "distance": 1280,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N90",
+      "to": "N75",
+      "distance": 1280,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N76",
+      "to": "N77",
+      "distance": 993,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N77",
+      "to": "N76",
+      "distance": 993,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N76",
+      "to": "N91",
+      "distance": 983,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N91",
+      "to": "N76",
+      "distance": 983,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N77",
+      "to": "N78",
+      "distance": 1314,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N78",
+      "to": "N77",
+      "distance": 1314,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N77",
+      "to": "N92",
+      "distance": 1061,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N92",
+      "to": "N77",
+      "distance": 1061,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N77",
+      "to": "N93",
+      "distance": 1634,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N93",
+      "to": "N77",
+      "distance": 1634,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N78",
+      "to": "N79",
+      "distance": 976,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N79",
+      "to": "N78",
+      "distance": 976,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N78",
+      "to": "N93",
+      "distance": 1342,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N93",
+      "to": "N78",
+      "distance": 1342,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N79",
+      "to": "N80",
+      "distance": 891,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N80",
+      "to": "N79",
+      "distance": 891,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N79",
+      "to": "N94",
+      "distance": 1209,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N94",
+      "to": "N79",
+      "distance": 1209,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N80",
+      "to": "N81",
+      "distance": 1229,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N81",
+      "to": "N80",
+      "distance": 1229,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N80",
+      "to": "N95",
+      "distance": 1179,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N95",
+      "to": "N80",
+      "distance": 1179,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N81",
+      "to": "N82",
+      "distance": 1002,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N82",
+      "to": "N81",
+      "distance": 1002,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N81",
+      "to": "N96",
+      "distance": 1215,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N96",
+      "to": "N81",
+      "distance": 1215,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N82",
+      "to": "N83",
+      "distance": 1329,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N83",
+      "to": "N82",
+      "distance": 1329,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N82",
+      "to": "N97",
+      "distance": 1326,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N97",
+      "to": "N82",
+      "distance": 1326,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N82",
+      "to": "N98",
+      "distance": 1502,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N98",
+      "to": "N82",
+      "distance": 1502,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N83",
+      "to": "N84",
+      "distance": 1028,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N84",
+      "to": "N83",
+      "distance": 1028,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N83",
+      "to": "N98",
+      "distance": 961,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N98",
+      "to": "N83",
+      "distance": 961,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N84",
+      "to": "N85",
+      "distance": 883,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N85",
+      "to": "N84",
+      "distance": 883,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N84",
+      "to": "N99",
+      "distance": 892,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N99",
+      "to": "N84",
+      "distance": 892,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N85",
+      "to": "N86",
+      "distance": 1162,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N86",
+      "to": "N85",
+      "distance": 1162,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N85",
+      "to": "N100",
+      "distance": 1006,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N100",
+      "to": "N85",
+      "distance": 1006,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N85",
+      "to": "N101",
+      "distance": 1693,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N101",
+      "to": "N85",
+      "distance": 1693,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N86",
+      "to": "N87",
+      "distance": 1147,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N87",
+      "to": "N86",
+      "distance": 1147,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N86",
+      "to": "N101",
+      "distance": 1238,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N101",
+      "to": "N86",
+      "distance": 1238,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N87",
+      "to": "N88",
+      "distance": 1158,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N88",
+      "to": "N87",
+      "distance": 1158,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N87",
+      "to": "N102",
+      "distance": 1090,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N102",
+      "to": "N87",
+      "distance": 1090,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N88",
+      "to": "N89",
+      "distance": 1075,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N89",
+      "to": "N88",
+      "distance": 1075,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N88",
+      "to": "N103",
+      "distance": 955,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N103",
+      "to": "N88",
+      "distance": 955,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N89",
+      "to": "N90",
+      "distance": 1022,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N90",
+      "to": "N89",
+      "distance": 1022,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N89",
+      "to": "N104",
+      "distance": 1069,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N104",
+      "to": "N89",
+      "distance": 1069,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N90",
+      "to": "N105",
+      "distance": 1110,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N105",
+      "to": "N90",
+      "distance": 1110,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N91",
+      "to": "N92",
+      "distance": 853,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N92",
+      "to": "N91",
+      "distance": 853,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N91",
+      "to": "N106",
+      "distance": 1282,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N106",
+      "to": "N91",
+      "distance": 1282,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N92",
+      "to": "N93",
+      "distance": 1119,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N93",
+      "to": "N92",
+      "distance": 1119,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N92",
+      "to": "N107",
+      "distance": 988,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N107",
+      "to": "N92",
+      "distance": 988,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N93",
+      "to": "N94",
+      "distance": 1168,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N94",
+      "to": "N93",
+      "distance": 1168,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N93",
+      "to": "F1",
+      "distance": 1017,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "F1",
+      "to": "N93",
+      "distance": 1017,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N94",
+      "to": "N95",
+      "distance": 974,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N95",
+      "to": "N94",
+      "distance": 974,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N94",
+      "to": "N109",
+      "distance": 1063,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N109",
+      "to": "N94",
+      "distance": 1063,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N95",
+      "to": "N96",
+      "distance": 1177,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N96",
+      "to": "N95",
+      "distance": 1177,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N95",
+      "to": "N110",
+      "distance": 1095,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N110",
+      "to": "N95",
+      "distance": 1095,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N96",
+      "to": "N97",
+      "distance": 1090,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N97",
+      "to": "N96",
+      "distance": 1090,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N96",
+      "to": "N111",
+      "distance": 956,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N111",
+      "to": "N96",
+      "distance": 956,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N97",
+      "to": "N98",
+      "distance": 1007,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N98",
+      "to": "N97",
+      "distance": 1007,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N97",
+      "to": "N112",
+      "distance": 1077,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N112",
+      "to": "N97",
+      "distance": 1077,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N98",
+      "to": "F2",
+      "distance": 1224,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "F2",
+      "to": "N98",
+      "distance": 1224,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N99",
+      "to": "N100",
+      "distance": 947,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N100",
+      "to": "N99",
+      "distance": 947,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N99",
+      "to": "N114",
+      "distance": 1164,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N114",
+      "to": "N99",
+      "distance": 1164,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N100",
+      "to": "N101",
+      "distance": 1077,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N101",
+      "to": "N100",
+      "distance": 1077,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N100",
+      "to": "N115",
+      "distance": 1031,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N115",
+      "to": "N100",
+      "distance": 1031,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N100",
+      "to": "N116",
+      "distance": 1465,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N116",
+      "to": "N100",
+      "distance": 1465,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N101",
+      "to": "N102",
+      "distance": 1071,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N102",
+      "to": "N101",
+      "distance": 1071,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N101",
+      "to": "N116",
+      "distance": 940,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N116",
+      "to": "N101",
+      "distance": 940,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N102",
+      "to": "N103",
+      "distance": 1143,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N103",
+      "to": "N102",
+      "distance": 1143,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N102",
+      "to": "N117",
+      "distance": 1081,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N117",
+      "to": "N102",
+      "distance": 1081,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N102",
+      "to": "H3",
+      "distance": 1544,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "H3",
+      "to": "N102",
+      "distance": 1544,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N103",
+      "to": "N104",
+      "distance": 1253,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N104",
+      "to": "N103",
+      "distance": 1253,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N103",
+      "to": "H3",
+      "distance": 983,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "H3",
+      "to": "N103",
+      "distance": 983,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N104",
+      "to": "N105",
+      "distance": 864,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N105",
+      "to": "N104",
+      "distance": 864,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N104",
+      "to": "N119",
+      "distance": 1010,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N119",
+      "to": "N104",
+      "distance": 1010,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N105",
+      "to": "N120",
+      "distance": 927,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N120",
+      "to": "N105",
+      "distance": 927,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N106",
+      "to": "N107",
+      "distance": 1014,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N107",
+      "to": "N106",
+      "distance": 1014,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N106",
+      "to": "N121",
+      "distance": 991,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N121",
+      "to": "N106",
+      "distance": 991,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N107",
+      "to": "F1",
+      "distance": 1149,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "F1",
+      "to": "N107",
+      "distance": 1149,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N107",
+      "to": "N122",
+      "distance": 1060,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N122",
+      "to": "N107",
+      "distance": 1060,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "F1",
+      "to": "N109",
+      "distance": 1019,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N109",
+      "to": "F1",
+      "distance": 1019,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "F1",
+      "to": "N123",
+      "distance": 1087,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N123",
+      "to": "F1",
+      "distance": 1087,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N109",
+      "to": "N110",
+      "distance": 1126,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N110",
+      "to": "N109",
+      "distance": 1126,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N109",
+      "to": "N124",
+      "distance": 1003,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N124",
+      "to": "N109",
+      "distance": 1003,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N110",
+      "to": "N111",
+      "distance": 1163,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N111",
+      "to": "N110",
+      "distance": 1163,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N110",
+      "to": "N125",
+      "distance": 1183,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N125",
+      "to": "N110",
+      "distance": 1183,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N111",
+      "to": "N112",
+      "distance": 1272,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N112",
+      "to": "N111",
+      "distance": 1272,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N111",
+      "to": "N126",
+      "distance": 1179,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N126",
+      "to": "N111",
+      "distance": 1179,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N112",
+      "to": "F2",
+      "distance": 983,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "F2",
+      "to": "N112",
+      "distance": 983,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N112",
+      "to": "N127",
+      "distance": 1021,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N127",
+      "to": "N112",
+      "distance": 1021,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "F2",
+      "to": "N128",
+      "distance": 865,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N128",
+      "to": "F2",
+      "distance": 865,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N114",
+      "to": "N115",
+      "distance": 1159,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N115",
+      "to": "N114",
+      "distance": 1159,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N114",
+      "to": "N129",
+      "distance": 1016,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N129",
+      "to": "N114",
+      "distance": 1016,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N114",
+      "to": "N130",
+      "distance": 1346,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N130",
+      "to": "N114",
+      "distance": 1346,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N115",
+      "to": "N116",
+      "distance": 944,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N116",
+      "to": "N115",
+      "distance": 944,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N115",
+      "to": "N130",
+      "distance": 1139,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N130",
+      "to": "N115",
+      "distance": 1139,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N116",
+      "to": "N117",
+      "distance": 1073,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N117",
+      "to": "N116",
+      "distance": 1073,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N116",
+      "to": "N131",
+      "distance": 1127,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N131",
+      "to": "N116",
+      "distance": 1127,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N117",
+      "to": "H3",
+      "distance": 1210,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "H3",
+      "to": "N117",
+      "distance": 1210,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N117",
+      "to": "N132",
+      "distance": 1012,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N132",
+      "to": "N117",
+      "distance": 1012,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "H3",
+      "to": "N119",
+      "distance": 942,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N119",
+      "to": "H3",
+      "distance": 942,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "H3",
+      "to": "N133",
+      "distance": 1178,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N133",
+      "to": "H3",
+      "distance": 1178,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N119",
+      "to": "N120",
+      "distance": 1198,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N120",
+      "to": "N119",
+      "distance": 1198,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N119",
+      "to": "N134",
+      "distance": 1105,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N134",
+      "to": "N119",
+      "distance": 1105,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N120",
+      "to": "N135",
+      "distance": 1127,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N135",
+      "to": "N120",
+      "distance": 1127,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N121",
+      "to": "N122",
+      "distance": 997,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N122",
+      "to": "N121",
+      "distance": 997,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N121",
+      "to": "N136",
+      "distance": 1089,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N136",
+      "to": "N121",
+      "distance": 1089,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N122",
+      "to": "N123",
+      "distance": 1220,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N123",
+      "to": "N122",
+      "distance": 1220,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N122",
+      "to": "N137",
+      "distance": 1051,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N137",
+      "to": "N122",
+      "distance": 1051,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N123",
+      "to": "N124",
+      "distance": 1073,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N124",
+      "to": "N123",
+      "distance": 1073,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N123",
+      "to": "N138",
+      "distance": 1080,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N138",
+      "to": "N123",
+      "distance": 1080,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N124",
+      "to": "N125",
+      "distance": 1129,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N125",
+      "to": "N124",
+      "distance": 1129,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N124",
+      "to": "N139",
+      "distance": 1035,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N139",
+      "to": "N124",
+      "distance": 1035,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N125",
+      "to": "N126",
+      "distance": 914,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N126",
+      "to": "N125",
+      "distance": 914,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N125",
+      "to": "N140",
+      "distance": 1040,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N140",
+      "to": "N125",
+      "distance": 1040,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N126",
+      "to": "N127",
+      "distance": 1112,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N127",
+      "to": "N126",
+      "distance": 1112,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N126",
+      "to": "N141",
+      "distance": 978,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N141",
+      "to": "N126",
+      "distance": 978,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N127",
+      "to": "N128",
+      "distance": 1039,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N128",
+      "to": "N127",
+      "distance": 1039,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N127",
+      "to": "N142",
+      "distance": 1094,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N142",
+      "to": "N127",
+      "distance": 1094,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N128",
+      "to": "N129",
+      "distance": 1188,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N129",
+      "to": "N128",
+      "distance": 1188,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N128",
+      "to": "N143",
+      "distance": 1211,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N143",
+      "to": "N128",
+      "distance": 1211,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N129",
+      "to": "N130",
+      "distance": 942,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N130",
+      "to": "N129",
+      "distance": 942,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N129",
+      "to": "N144",
+      "distance": 1205,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N144",
+      "to": "N129",
+      "distance": 1205,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N130",
+      "to": "N131",
+      "distance": 1140,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N131",
+      "to": "N130",
+      "distance": 1140,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N130",
+      "to": "N145",
+      "distance": 1325,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N145",
+      "to": "N130",
+      "distance": 1325,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N131",
+      "to": "N132",
+      "distance": 1068,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N132",
+      "to": "N131",
+      "distance": 1068,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N131",
+      "to": "N146",
+      "distance": 1083,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N146",
+      "to": "N131",
+      "distance": 1083,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N132",
+      "to": "N133",
+      "distance": 1220,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N133",
+      "to": "N132",
+      "distance": 1220,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N132",
+      "to": "N147",
+      "distance": 961,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N147",
+      "to": "N132",
+      "distance": 961,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N133",
+      "to": "N134",
+      "distance": 1099,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N134",
+      "to": "N133",
+      "distance": 1099,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N133",
+      "to": "N148",
+      "distance": 1287,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N148",
+      "to": "N133",
+      "distance": 1287,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N134",
+      "to": "N135",
+      "distance": 1122,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N135",
+      "to": "N134",
+      "distance": 1122,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N134",
+      "to": "N149",
+      "distance": 1045,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N149",
+      "to": "N134",
+      "distance": 1045,
+      "road_type": "main",
+      "speed": 30
+    },
+    {
+      "from": "N135",
+      "to": "N150",
+      "distance": 1097,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N150",
+      "to": "N135",
+      "distance": 1097,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N136",
+      "to": "N137",
+      "distance": 1061,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N137",
+      "to": "N136",
+      "distance": 1061,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N137",
+      "to": "N138",
+      "distance": 964,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N138",
+      "to": "N137",
+      "distance": 964,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N138",
+      "to": "N139",
+      "distance": 1193,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N139",
+      "to": "N138",
+      "distance": 1193,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N139",
+      "to": "N140",
+      "distance": 1089,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N140",
+      "to": "N139",
+      "distance": 1089,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N140",
+      "to": "N141",
+      "distance": 1163,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N141",
+      "to": "N140",
+      "distance": 1163,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N141",
+      "to": "N142",
+      "distance": 870,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N142",
+      "to": "N141",
+      "distance": 870,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N142",
+      "to": "N143",
+      "distance": 1262,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N143",
+      "to": "N142",
+      "distance": 1262,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N144",
+      "to": "N145",
+      "distance": 948,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N145",
+      "to": "N144",
+      "distance": 948,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N145",
+      "to": "N146",
+      "distance": 1060,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N146",
+      "to": "N145",
+      "distance": 1060,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N146",
+      "to": "N147",
+      "distance": 1063,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N147",
+      "to": "N146",
+      "distance": 1063,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N147",
+      "to": "N148",
+      "distance": 1205,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N148",
+      "to": "N147",
+      "distance": 1205,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N148",
+      "to": "N149",
+      "distance": 1035,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N149",
+      "to": "N148",
+      "distance": 1035,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N149",
+      "to": "N150",
+      "distance": 1145,
+      "road_type": "secondary",
+      "speed": 15
+    },
+    {
+      "from": "N150",
+      "to": "N149",
+      "distance": 1145,
+      "road_type": "secondary",
+      "speed": 15
+    }
+  ]
+}
